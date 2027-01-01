@@ -101,3 +101,14 @@
 // }
 
 // timingCheack(huors)
+
+
+// question no :3
+// sirf js ka code ha baqi sara is sawal ka code indexedDB.html main ha...
+
+function deletRow(button){
+    button.parentElement.parentElement.remove()
+}
+
+
+
