@@ -111,4 +111,23 @@ function deletRow(button){
 }
 
 
+// question no :4
+// sirf js ka code ha baqi sara is sawal ka code indexedDB.html main ha...
 
+var counter = 0;
+
+function increase() {
+  
+    counter++
+    console.log(counter);
+    
+
+}
+
+function decrease() {
+  
+    counter--
+    console.log(counter);
+    
+
+}
